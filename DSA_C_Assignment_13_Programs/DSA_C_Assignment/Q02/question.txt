@@ -1,0 +1,1 @@
+Question 2: Second largest and second smallest distinct elements\n\nSecond largest and second smallest distinct elements. Refer to the assignment statement for the full constraints and required behaviour.\n

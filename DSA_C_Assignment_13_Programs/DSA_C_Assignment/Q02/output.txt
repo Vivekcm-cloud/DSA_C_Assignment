@@ -1,0 +1,2 @@
+Second smallest: 8
+Second largest: 10
